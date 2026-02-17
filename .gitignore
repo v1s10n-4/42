@@ -1,0 +1,12 @@
+# Environment / secrets
+.env
+
+# Build artifacts
+*.o
+*.a
+*.out
+*.exe
+
+# macOS
+.DS_Store
+*.dSYM/
