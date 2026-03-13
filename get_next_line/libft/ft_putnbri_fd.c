@@ -34,7 +34,7 @@ void		ft_putnbri_fd(int n, int fd)
 	{
 		while (j < tmp)
 			j *= 10;
-		j = j ? j /= 10 : 0;
+		j = j ? j / 10 : 0;
 		ft_putchar_fd('0' + (tmp / j), fd);
 		tmp -= j * (tmp / j);
 	}
