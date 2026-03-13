@@ -1,0 +1,11 @@
+# Object files
+*.o
+
+# Static libraries
+*.a
+
+# Compiled binaries
+ft_display_file
+
+# IDE files
+.idea/
